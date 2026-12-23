@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="個人設計作品集">
+  <title>J. LIU — Digital Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav-shell">
+    <a class="brand" href="#top" aria-label="回到首頁">J<span>.</span>LIU</a>
+    <nav class="nav-links" aria-label="主要導覽">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="切換主題" aria-pressed="false">
+      <span class="theme-dot"></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow"><span>Available for projects</span><span>2026</span></p>
+      <h1 id="hero-title">Digital designer<br><em>for bold ideas.</em></h1>
+      <div class="hero-footer">
+        <p>我把複雜資訊變成清楚、有感的數位體驗。</p>
+        <a class="round-link" href="#work" aria-label="瀏覽作品">
+          <span>View work</span>
+          <b>↓</b>
+        </a>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">Selected work</h2>
+        <div class="filters" aria-label="作品類別篩選">
+          <button class="filter is-active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="brand">Brand</button>
+          <button class="filter" type="button" data-filter="digital">Digital</button>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <article class="project project-large" data-category="brand">
+          <a href="#" class="project-image image-coral" aria-label="查看 Forma 品牌專案">
+            <div class="art-forma">
+              <span class="forma-a">A</span>
+              <span class="forma-line"></span>
+              <span class="forma-mark">FOR</span>
+            </div>
+          </a>
+          <div class="project-meta">
+            <h3>Forma / Visual Identity</h3>
+            <p>Branding · 2026</p>
+          </div>
+        </article>
+
+        <article class="project" data-category="digital">
+          <a href="#" class="project-image image-blue" aria-label="查看 North Journal 專案">
+            <div class="browser-card">
+              <div class="browser-bar"><i></i><i></i><i></i></div>
+              <div class="browser-content">
+                <span>NO. 04</span>
+                <strong>NORTH<br>JOURNAL</strong>
+                <div class="journal-line"></div>
+              </div>
+            </div>
+          </a>
+          <div class="project-meta">
+            <h3>North Journal</h3>
+            <p>Digital · 2025</p>
+          </div>
+        </article>
+
+        <article class="project" data-category="brand">
+          <a href="#" class="project-image image-green" aria-label="查看 Kinfolk Objects 專案">
+            <div class="poster">
+              <p>KINFOLK</p>
+              <div class="poster-object"></div>
+              <small>OBJECTS FOR DAILY LIFE</small>
+            </div>
+          </a>
+          <div class="project-meta">
+            <h3>Kinfolk Objects</h3>
+            <p>Packaging · 2025</p>
+          </div>
+        </article>
+
+        <article class="project project-wide" data-category="digital">
+          <a href="#" class="project-image image-yellow" aria-label="查看 Metric 專案">
+            <div class="metric-board">
+              <div class="metric-side">
+                <span>METRIC</span>
+                <small>Performance dashboard</small>
+              </div>
+              <div class="metric-chart">
+                <div class="metric-stat"><strong>82</strong><span>%</span></div>
+                <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+          </a>
+          <div class="project-meta">
+            <h3>Metric Dashboard</h3>
+            <p>Product · 2024</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <p class="section-label">About / 01</p>
+      <div class="about-copy">
+        <h2 id="about-title">Good design makes<br>the right thing feel obvious.</h2>
+        <div class="about-details">
+          <p>獨立設計師，專注品牌識別、產品介面與視覺系統。工作方式直接、節奏清楚，從策略到細節一起完成。</p>
+          <dl>
+            <div><dt>Base</dt><dd>台北 / Remote</dd></div>
+            <div><dt>Services</dt><dd>Brand / UI / Strategy</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <p>Have a project in mind?</p>
+      <a id="contact-title" href="mailto:hello@jliu.design">hello@jliu.design <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 J. LIU</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
