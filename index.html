@@ -3,140 +3,136 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="個人設計作品集">
-  <title>J. LIU — Digital Designer</title>
+  <meta name="description" content="HushDesk 個人工具工作台">
+  <title>HushDesk 工具工作台</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="nav-shell">
-    <a class="brand" href="#top" aria-label="回到首頁">J<span>.</span>LIU</a>
-    <nav class="nav-links" aria-label="主要導覽">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+  <aside class="sidebar">
+    <a class="brand" href="#top" aria-label="回到工作台">
+      <span class="brand-mark">H</span>
+      <span>HushDesk</span>
+    </a>
+
+    <nav class="nav-list" aria-label="工具列表">
+      <button class="nav-item is-active" type="button" data-tool="workspace"><span class="nav-symbol">⌂</span><span>工作台</span></button>
+      <button class="nav-item" type="button" data-tool="text"><span class="nav-symbol">Aa</span><span>文字工具</span></button>
+      <button class="nav-item" type="button" data-tool="unit"><span class="nav-symbol">↔</span><span>單位換算</span></button>
+      <button class="nav-item" type="button" data-tool="timer"><span class="nav-symbol">◷</span><span>專注計時</span></button>
     </nav>
-    <button class="theme-toggle" type="button" aria-label="切換主題" aria-pressed="false">
-      <span class="theme-dot"></span>
-    </button>
-  </header>
 
-  <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
-      <p class="eyebrow"><span>Available for projects</span><span>2026</span></p>
-      <h1 id="hero-title">Digital designer<br><em>for bold ideas.</em></h1>
-      <div class="hero-footer">
-        <p>我把複雜資訊變成清楚、有感的數位體驗。</p>
-        <a class="round-link" href="#work" aria-label="瀏覽作品">
-          <span>View work</span>
-          <b>↓</b>
-        </a>
+    <div class="sidebar-footer">
+      <button class="theme-button" type="button" aria-label="切換主題" aria-pressed="false"><span>◐</span> 主題</button>
+      <p>LOCAL ONLY</p>
+    </div>
+  </aside>
+
+  <main id="top" class="main-shell">
+    <header class="topbar">
+      <button class="menu-button" type="button" aria-label="開啟選單">☰</button>
+      <div>
+        <p class="topbar-label">Personal workspace</p>
+        <h1 id="view-title">工作台</h1>
       </div>
-    </section>
+      <div class="status"><span></span> All systems ready</div>
+    </header>
 
-    <section class="work" id="work" aria-labelledby="work-title">
-      <div class="section-head">
-        <h2 id="work-title">Selected work</h2>
-        <div class="filters" aria-label="作品類別篩選">
-          <button class="filter is-active" type="button" data-filter="all">All</button>
-          <button class="filter" type="button" data-filter="brand">Brand</button>
-          <button class="filter" type="button" data-filter="digital">Digital</button>
+    <div class="content">
+      <section class="tool-view is-active" id="workspace" aria-labelledby="workspace-title">
+        <div class="workspace-heading">
+          <div>
+            <p class="eyebrow">TODAY / <span id="today-date">2026.12.30</span></p>
+            <h2 id="workspace-title">今天要處理什麼？</h2>
+          </div>
+          <button class="primary-button" type="button" data-open-tool="text">開始處理 <span>→</span></button>
         </div>
-      </div>
 
-      <div class="project-grid">
-        <article class="project project-large" data-category="brand">
-          <a href="#" class="project-image image-coral" aria-label="查看 Forma 品牌專案">
-            <div class="art-forma">
-              <span class="forma-a">A</span>
-              <span class="forma-line"></span>
-              <span class="forma-mark">FOR</span>
-            </div>
-          </a>
-          <div class="project-meta">
-            <h3>Forma / Visual Identity</h3>
-            <p>Branding · 2026</p>
-          </div>
-        </article>
+        <div class="tool-grid">
+          <article class="tool-card text-card" data-open-tool="text">
+            <div class="card-head"><span>01</span><span>TEXT</span></div>
+            <div class="card-icon">Aa</div>
+            <h3>文字工具</h3>
+            <p>統計字數、清除空格、大小寫轉換。</p>
+            <span class="card-arrow">↗</span>
+          </article>
 
-        <article class="project" data-category="digital">
-          <a href="#" class="project-image image-blue" aria-label="查看 North Journal 專案">
-            <div class="browser-card">
-              <div class="browser-bar"><i></i><i></i><i></i></div>
-              <div class="browser-content">
-                <span>NO. 04</span>
-                <strong>NORTH<br>JOURNAL</strong>
-                <div class="journal-line"></div>
-              </div>
-            </div>
-          </a>
-          <div class="project-meta">
-            <h3>North Journal</h3>
-            <p>Digital · 2025</p>
-          </div>
-        </article>
+          <article class="tool-card unit-card" data-open-tool="unit">
+            <div class="card-head"><span>02</span><span>CONVERT</span></div>
+            <div class="unit-preview"><strong>1.83</strong><span>m</span><b>→</b><strong>183</strong><span>cm</span></div>
+            <h3>單位換算</h3>
+            <p>長度、重量與溫度一次搞定。</p>
+            <span class="card-arrow">↗</span>
+          </article>
 
-        <article class="project" data-category="brand">
-          <a href="#" class="project-image image-green" aria-label="查看 Kinfolk Objects 專案">
-            <div class="poster">
-              <p>KINFOLK</p>
-              <div class="poster-object"></div>
-              <small>OBJECTS FOR DAILY LIFE</small>
-            </div>
-          </a>
-          <div class="project-meta">
-            <h3>Kinfolk Objects</h3>
-            <p>Packaging · 2025</p>
-          </div>
-        </article>
+          <article class="tool-card timer-card" data-open-tool="timer">
+            <div class="card-head"><span>03</span><span>FOCUS</span></div>
+            <div class="timer-preview"><span>25</span><i>:</i><span>00</span></div>
+            <h3>專注計時</h3>
+            <p>設定工作時段，保持專注節奏。</p>
+            <span class="card-arrow">↗</span>
+          </article>
 
-        <article class="project project-wide" data-category="digital">
-          <a href="#" class="project-image image-yellow" aria-label="查看 Metric 專案">
-            <div class="metric-board">
-              <div class="metric-side">
-                <span>METRIC</span>
-                <small>Performance dashboard</small>
-              </div>
-              <div class="metric-chart">
-                <div class="metric-stat"><strong>82</strong><span>%</span></div>
-                <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              </div>
-            </div>
-          </a>
-          <div class="project-meta">
-            <h3>Metric Dashboard</h3>
-            <p>Product · 2024</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="about" id="about" aria-labelledby="about-title">
-      <p class="section-label">About / 01</p>
-      <div class="about-copy">
-        <h2 id="about-title">Good design makes<br>the right thing feel obvious.</h2>
-        <div class="about-details">
-          <p>獨立設計師，專注品牌識別、產品介面與視覺系統。工作方式直接、節奏清楚，從策略到細節一起完成。</p>
-          <dl>
-            <div><dt>Base</dt><dd>台北 / Remote</dd></div>
-            <div><dt>Services</dt><dd>Brand / UI / Strategy</dd></div>
-          </dl>
+          <article class="tool-card note-card">
+            <div class="card-head"><span>04</span><span>QUICK NOTE</span></div>
+            <textarea id="quick-note" aria-label="快速筆記" placeholder="寫下暫時想到的事..."></textarea>
+            <div class="note-footer"><span id="note-state">已自動儲存</span><button id="clear-note" type="button">清除</button></div>
+          </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <p>Have a project in mind?</p>
-      <a id="contact-title" href="mailto:hello@jliu.design">hello@jliu.design <span>↗</span></a>
-    </section>
+      <section class="tool-view" id="text" aria-labelledby="text-title">
+        <div class="panel-heading"><div><p class="eyebrow">TEXT / UTILITY</p><h2 id="text-title">文字工具</h2></div><span id="text-result-count">0 字</span></div>
+        <div class="text-workspace">
+          <textarea id="text-input" aria-label="輸入文字" placeholder="在這裡貼上或輸入文字..."></textarea>
+          <div class="text-actions">
+            <button type="button" data-text-action="trim">移除多餘空格</button>
+            <button type="button" data-text-action="upper">轉大寫</button>
+            <button type="button" data-text-action="lower">轉小寫</button>
+            <button type="button" data-text-action="reverse">反轉文字</button>
+            <button type="button" data-text-action="copy">複製文字</button>
+            <button type="button" data-text-action="clear" class="danger-button">清除</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="tool-view" id="unit" aria-labelledby="unit-title">
+        <div class="panel-heading"><div><p class="eyebrow">CONVERT / UTILITY</p><h2 id="unit-title">單位換算</h2></div></div>
+        <div class="converter">
+          <div class="converter-tabs" role="tablist">
+            <button class="converter-tab is-active" type="button" data-category="length">長度</button>
+            <button class="converter-tab" type="button" data-category="weight">重量</button>
+            <button class="converter-tab" type="button" data-category="temperature">溫度</button>
+          </div>
+          <div class="converter-body">
+            <label>數值<input id="convert-value" type="number" value="1" step="any"></label>
+            <label>從<select id="convert-from"></select></label>
+            <button class="swap-button" id="swap-units" type="button" aria-label="交換單位">⇄</button>
+            <label>到<select id="convert-to"></select></label>
+            <output id="convert-output">100 cm</output>
+          </div>
+        </div>
+      </section>
+
+      <section class="tool-view" id="timer" aria-labelledby="timer-title">
+        <div class="panel-heading"><div><p class="eyebrow">FOCUS / UTILITY</p><h2 id="timer-title">專注計時</h2></div></div>
+        <div class="timer-panel">
+          <div class="timer-ring">
+            <div><span id="timer-display">25:00</span><small id="timer-status">READY</small></div>
+          </div>
+          <div class="timer-controls">
+            <label>工作分鐘<input id="timer-minutes" type="number" value="25" min="1" max="180"></label>
+            <div>
+              <button id="timer-start" class="primary-button" type="button">開始</button>
+              <button id="timer-reset" class="secondary-button" type="button">重設</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
-
-  <footer>
-    <p>© 2026 J. LIU</p>
-    <a href="#top">Back to top ↑</a>
-  </footer>
 
   <script src="script.js"></script>
 </body>
